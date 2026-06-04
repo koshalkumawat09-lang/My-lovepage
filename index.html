@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be mine? 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="question-container">
+        <div class="gif-container">
+            <!-- Cute Panda GIF -->
+            <img id="status-gif" src="https://media.tenor.com/WgMTMBNaEEoAAAAi/panda-heart.gif" alt="Cute Panda">
+        </div>
+        <!-- You can change the text inside the <h1> tag if you want -->
+        <h1 id="question-text">will you go on a date with me ? 🌸</h1>
+        <p class="subtitle">Only for you Himanshi(snuggle bug) 💌</p>
+        
+        <div class="btn-group">
+            <button class="btn yes-btn" onclick="selectYes()">Yes! ❤️</button>
+            <button class="btn no-btn" id="no-button" onmouseover="moveNoButton()" onclick="moveNoButton()">No 💔</button>
+        </div>
+    </div>
+
+    <div class="container hidden" id="success-container">
+        <div class="gif-container">
+            <img src="https://media.tenor.com/gU8VCepnC34AAAAi/goma-happy.gif" alt="Celebration">
+        </div>
+        <h1>Yay! I knew you would say YES! ❤️</h1>
+        <p class="subtitle">You are the best thing that ever happened to me. 🌹</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
